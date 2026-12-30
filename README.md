@@ -73,7 +73,7 @@ I'm a full-stack developer in Tripoli, Lebanon. I build web apps end to end: the
 | Feb – Mar 2025 | Database Engineer Intern | M365Connect |
 | Feb – Aug 2024 | Web Developer Intern | CodiTech Solutions |
 
-Now: Samsung Innovation Campus AI course (Levant 2026) and my MSc at LIU.
+Now: my MSc at LIU. In December 2026 I completed the [Samsung Innovation Campus AI course](https://jad-obeidd.github.io/assets/certificates/samsung-ai.webp) (Levant, October to December 2026).
 
 ## My year in 3D
 
